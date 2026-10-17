@@ -27,7 +27,7 @@
 
 Try it out immediately without deployment:
 
-🌐 **URL**: [https://zao.qzz.io](https://zao.qzz.io)
+🌐 **URL**: [https://zao.qzz.io](https://kg.zaoan0418.workers.dev/)
 
 | Role | Username | Password | Notes |
 | :--- | :--- | :--- | :--- |
@@ -115,7 +115,7 @@ A: No. Use the **✎ (Edit)** button in the Settings panel to rename. The system
 
 无需部署，直接点击下方链接体验：
 
-🌐 **URL**: [https://zao.qzz.io](https://zao.qzz.io)
+🌐 **URL**: [https://zao.qzz.io]([https://zao.qzz.io](https://kg.zaoan0418.workers.dev/))
 
 | 测试用户 | 测试密码 | 提醒 |
 | :--- | :--- | :--- |
